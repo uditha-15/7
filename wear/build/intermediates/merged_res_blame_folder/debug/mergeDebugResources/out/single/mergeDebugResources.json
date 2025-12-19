@@ -1,0 +1,10 @@
+[
+    {
+        "merged": "ai.vigilant.app.wear-debug-21:/mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "ai.vigilant.app.wear-main-23:/mipmap-anydpi-v26/ic_launcher.xml"
+    },
+    {
+        "merged": "ai.vigilant.app.wear-debug-21:/drawable-nodpi_ic_vigilant_foreground.png.flat",
+        "source": "ai.vigilant.app.wear-main-23:/drawable-nodpi/ic_vigilant_foreground.png"
+    }
+]

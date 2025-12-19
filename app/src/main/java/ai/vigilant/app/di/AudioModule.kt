@@ -1,0 +1,21 @@
+package ai.vigilant.app.di
+
+import ai.vigilant.app.sensing.AudioCapturer
+import android.content.Context
+import dagger.Module
+import dagger.Provides
+import dagger.hilt.InstallIn
+import dagger.hilt.android.qualifiers.ApplicationContext
+import dagger.hilt.components.SingletonComponent
+import javax.inject.Singleton
+
+@Module
+@InstallIn(SingletonComponent::class)
+object AudioModule {
+    
+    @Provides
+    @Singleton
+    fun provideAudioCapturer(@ApplicationContext context: Context): AudioCapturer {
+        return AudioCapturer(context)
+    }
+}

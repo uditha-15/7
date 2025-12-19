@@ -1,0 +1,10 @@
+[
+    {
+        "merged": "ai.vigilant.app-debug-62:/mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "ai.vigilant.app-main-64:/mipmap-anydpi-v26/ic_launcher.xml"
+    },
+    {
+        "merged": "ai.vigilant.app-debug-62:/drawable-nodpi_ic_vigilant_foreground.png.flat",
+        "source": "ai.vigilant.app-main-64:/drawable-nodpi/ic_vigilant_foreground.png"
+    }
+]

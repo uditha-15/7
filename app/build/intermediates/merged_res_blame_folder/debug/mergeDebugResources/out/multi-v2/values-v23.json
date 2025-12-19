@@ -1,0 +1,19 @@
+{
+    "logs": [
+        {
+            "outputFile": "ai.vigilant.app-mergeDebugResources-60:/values-v23/values-v23.xml",
+            "map": [
+                {
+                    "source": "/Users/rs_en/.gradle/caches/transforms-4/b88a5f2226c9d6baf4b2ea3c181d2802/transformed/work-runtime-2.9.1/res/values-v23/values-v23.xml",
+                    "from": {
+                        "startLines": "2,3",
+                        "startColumns": "4,4",
+                        "startOffsets": "55,121",
+                        "endColumns": "65,62",
+                        "endOffsets": "116,179"
+                    }
+                }
+            ]
+        }
+    ]
+}
